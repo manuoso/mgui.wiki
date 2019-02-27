@@ -15,7 +15,7 @@ Welcome to the mgui wiki!
 * [motion_planning](https://github.com/Bardo91/motion_planning) 
 * [Marble](https://marble.kde.org/sources.php) From source code installation
 
-### Receivers
+### RECEIVERS
 * [UAL](https://github.com/grvcTeam/grvc-ual)
 
 ## INSTALLATION GUIDE
